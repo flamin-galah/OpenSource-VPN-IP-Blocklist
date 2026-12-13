@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.jpg" alt="Flamin Galah" >
+  <img src="banner.png" alt="Flamin Galah" >
 </p>
 
 <p align="center">
