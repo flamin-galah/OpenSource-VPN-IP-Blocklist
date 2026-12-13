@@ -50,3 +50,5 @@ Feed the list to your firewall, IDS, or security tool of choice. Suitable for ne
 
 ## Update
 
+The list is refreshed daily.
+
