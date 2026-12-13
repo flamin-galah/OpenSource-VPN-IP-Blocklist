@@ -33,6 +33,7 @@ Aggregated VPN IP blocklist compiled from multiple open-source lists, summarized
 - [X4BNet/lists_vpn](https://github.com/X4BNet/lists_vpn) — ASN-based VPN networks
 - [tn3w/ProtonVPN-IPs](https://github.com/tn3w/ProtonVPN-IPs) — ProtonVPN ranges
 - [NazgulCoder/IPLists](https://github.com/NazgulCoder/IPLists) — Daily updated VPN lists
+- Surfshark AS209854 (Cyberzone) — aggregated prefixes from ipverse, with Google ranges filtered out
 
 
 ## Format
