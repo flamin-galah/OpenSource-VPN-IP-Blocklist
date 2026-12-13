@@ -1,6 +1,12 @@
+<p align="center">
+  <img src="grok-logo.jpg" alt="Grok" width="300">
+</p>
+
 # Open Source VPN IP Blocklist
 
 Aggregated VPN IP blocklist compiled from multiple open-source lists, summarized to covering subnets for efficient firewall and security use.
+
+Generated with assistance from Grok.
 
 ## Sources
 
