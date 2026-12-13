@@ -18,6 +18,7 @@ Aggregated VPN IP blocklist compiled from multiple open-source lists, summarized
 - **IPv4:** 20136
 - **IPv6:** 11711
 
+
 ## Sources
 
 - [Joe12387/open-source-vpn-ip-lists](https://github.com/Joe12387/open-source-vpn-ip-lists) — Provider-published server/egress IPs
