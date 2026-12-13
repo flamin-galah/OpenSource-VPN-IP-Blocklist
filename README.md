@@ -50,11 +50,6 @@ Feed the list to your firewall, IDS, or security tool of choice. Suitable for ne
 
 ## Update
 
-## Feed URL (comment-free)
-
-For firewall feeds that don't support comments:
-
-```
 https://raw.githubusercontent.com/flamin-galah/OpenSource-VPN-IP-Blocklist/main/OpenSource-VPN-IP-Blocklist-feed.txt
 ```
 
