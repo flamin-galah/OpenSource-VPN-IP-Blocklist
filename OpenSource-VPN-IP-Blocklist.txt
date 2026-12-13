@@ -1,12 +1,9 @@
 # Flamin Galah - Open Source VPN IP Blocklist
+# https://raw.githubusercontent.com/flamin-galah/OpenSource-VPN-IP-Blocklist/main/OpenSource-VPN-IP-Blocklist.txt
+# https://github.com/flamin-galah/OpenSource-VPN-IP-Blocklist
 # Aggregated and collapsed from multiple open-source sources
 # Updated: 2026-12-13
 # Note: Broad Google ranges excluded to preserve Android connectivity checks
-# Format: one CIDR per line
-#
-# Flamin Galah - Open Source VPN IP Blocklist
-# Aggregated and collapsed from multiple open-source sources
-# Updated: 2026-12-13
 # Format: one CIDR per line
 #
 1.1.189.0/24
