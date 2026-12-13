@@ -50,4 +50,3 @@ Feed the list to your firewall, IDS, or security tool of choice. Suitable for ne
 
 ## Update
 
-The list is refreshed daily. The primary file is always named `OpenSource-VPN-IP-Blocklist.txt`.
