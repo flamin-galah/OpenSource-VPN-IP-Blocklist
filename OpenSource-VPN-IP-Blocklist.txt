@@ -1,6 +1,5 @@
 # Flamin Galah - Open Source VPN IP Blocklist
 # Aggregated and collapsed from multiple open-source sources
-# Sources: Joe12387, X4BNet, tn3w/ProtonVPN-IPs, cloud-ip-ranges.com, NazgulCoder/IPLists
 # Updated: 2026-12-13
 # Format: one CIDR per line
 #
@@ -19214,6 +19213,7 @@
 206.206.123.0/24
 206.206.124.0/23
 206.206.192.0/24
+206.212.255.0/24
 206.217.206.0/24
 206.220.172.0/22
 206.223.232.0/24
