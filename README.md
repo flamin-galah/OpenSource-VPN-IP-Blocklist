@@ -14,9 +14,10 @@ Aggregated VPN IP blocklist compiled from multiple open-source lists, summarized
 
 ## Stats
 
-- **Total subnets:** 12043
-- **IPv4:** 10532
-- **IPv6:** 1517
+- **Total subnets:** 18329
+- **IPv4:** 16678
+- **IPv6:** 1656
+
 
 
 
@@ -26,7 +27,11 @@ Aggregated VPN IP blocklist compiled from multiple open-source lists, summarized
 
 ## Sources
 
-- [cloud-ip-ranges.com](https://cloud-ip-ranges.com/categories/vpn-networks) — VPN providers only (AirVPN, IVPN, Mullvad, NordVPN, OVPN, PIA, Windscribe)
+- [cloud-ip-ranges.com](https://cloud-ip-ranges.com/categories/vpn-networks) — VPN providers (AirVPN, IVPN, Mullvad, NordVPN, OVPN, PIA, Windscribe)
+- [Joe12387/open-source-vpn-ip-lists](https://github.com/Joe12387/open-source-vpn-ip-lists) — Provider-published server/egress IPs
+- [X4BNet/lists_vpn](https://github.com/X4BNet/lists_vpn) — ASN-based VPN networks
+- [tn3w/ProtonVPN-IPs](https://github.com/tn3w/ProtonVPN-IPs) — ProtonVPN ranges
+- [NazgulCoder/IPLists](https://github.com/NazgulCoder/IPLists) — Daily updated VPN lists
 
 
 ## Format
