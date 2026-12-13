@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="logo.jpg" alt="Flamin Galah Open Source VPN IP Blocklist" width="700">
+</p>
+
+<p align="center">
   <a href="https://grok.x.ai"><img src="https://img.shields.io/badge/Grok-Built%20with-black?style=for-the-badge&logo=x&logoColor=white" alt="Built with Grok"></a>
   <a href="https://x.ai"><img src="https://img.shields.io/badge/xAI-Official-black?style=for-the-badge&logo=x&logoColor=white" alt="xAI"></a>
   <a href="https://github.com/flamin-galah/OpenSource-VPN-IP-Blocklist"><img src="https://img.shields.io/badge/Updates-Daily-blue?style=for-the-badge" alt="Updated daily"></a>
