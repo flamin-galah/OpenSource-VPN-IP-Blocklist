@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.jpg" alt="Flamin Galah Open Source VPN IP Blocklist" width="700">
+  <img src="logo.png" alt="Flamin Galah" width="180">
 </p>
 
 <p align="center">
