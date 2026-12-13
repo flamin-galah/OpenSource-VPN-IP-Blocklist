@@ -12,9 +12,10 @@
 
 ## Stats
 
-- **Total subnets:** 31845
-- **IPv4:** 20139
-- **IPv6:** 11708
+- **Total subnets:** 31842
+- **IPv4:** 20136
+- **IPv6:** 11711
+
 
 
 
