@@ -10,49 +10,37 @@
 
 # Open Source VPN IP Blocklist
 
+Aggregated VPN IP blocklist compiled from multiple open-source lists, summarized to covering subnets for efficient firewall and security use.
+
 ## Stats
 
 - **Total subnets:** 31842
 - **IPv4:** 20136
 - **IPv6:** 11711
 
-
-
-
-Aggregated VPN IP blocklist compiled from multiple open-source lists, summarized to covering subnets for efficient firewall and security use.
-
-Generated with assistance from Grok.
-
 ## Sources
 
-- [Joe12387/open-source-vpn-ip-lists](https://github.com/Joe12387/open-source-vpn-ip-lists) — Provider-published server/egress IPs (AirVPN, IVPN, Mullvad, NordVPN, OVPN, PIA, ProtonVPN, RiseupVPN, Surfshark, Windscribe)
-- [X4BNet/lists_vpn](https://github.com/X4BNet/lists_vpn) — ASN-based VPN networks (IPv4 and IPv6)
+- [Joe12387/open-source-vpn-ip-lists](https://github.com/Joe12387/open-source-vpn-ip-lists) — Provider-published server/egress IPs
+- [X4BNet/lists_vpn](https://github.com/X4BNet/lists_vpn) — ASN-based VPN networks
 - [NazgulCoder/IPLists](https://github.com/NazgulCoder/IPLists) — Daily updated VPN lists
-- [fastasfuck-net/VPN-List](https://github.com/fastasfuck-net/VPN-List) — Aggregated VPN/proxy IPs
-- [mthcht/awesome-lists (VPN)](https://github.com/mthcht/awesome-lists/tree/main/Lists/VPN) — Per-provider server lists (Mullvad, NordVPN, ProtonVPN, Surfshark)
-- [cloud-ip-ranges.com](https://cloud-ip-ranges.com/categories/vpn-networks) — Provider ranges (AirVPN, Mullvad, NordVPN, Windscribe, IVPN, Tor)
+- [tn3w/ProtonVPN-IPs](https://github.com/tn3w/ProtonVPN-IPs) — ProtonVPN entry/exit ranges
+- [cloud-ip-ranges.com](https://cloud-ip-ranges.com/categories/vpn-networks) — Provider ranges
 
 ## Format
 
 - One CIDR network per line
-- IPv4 aggregated to `/24` (then collapsed)
-- IPv6 aggregated to `/48` (then collapsed)
-- No individual host addresses (`/32` or `/128`)
+- Collapsed to minimal covering subnets
 - Sorted and deduplicated
 
 ## File
 
-- `OpenSource-VPN-IP-Blocklist.txt` — Latest version (updated daily)
+`OpenSource-VPN-IP-Blocklist.txt`
 
-## Usage
-
-Feed the list to your firewall, IDS, or security tool of choice. Suitable for network blocklists, threat intelligence feeds, and egress filtering.
+Feed URL:
+```
+https://raw.githubusercontent.com/flamin-galah/OpenSource-VPN-IP-Blocklist/main/OpenSource-VPN-IP-Blocklist.txt
+```
 
 ## Update
 
-https://raw.githubusercontent.com/flamin-galah/OpenSource-VPN-IP-Blocklist/main/OpenSource-VPN-IP-Blocklist-feed.txt
-```
-
-
 The list is refreshed daily.
-
