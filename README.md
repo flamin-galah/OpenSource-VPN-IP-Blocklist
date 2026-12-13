@@ -4,10 +4,12 @@ Aggregated VPN IP blocklist compiled from multiple open-source lists, summarized
 
 ## Sources
 
-- [Joe12387/open-source-vpn-ip-lists](https://github.com/Joe12387/open-source-vpn-ip-lists) — Provider-published server/egress IPs
-- [X4BNet/lists_vpn](https://github.com/X4BNet/lists_vpn) — ASN-based VPN networks
+- [Joe12387/open-source-vpn-ip-lists](https://github.com/Joe12387/open-source-vpn-ip-lists) — Provider-published server/egress IPs (AirVPN, IVPN, Mullvad, NordVPN, OVPN, PIA, ProtonVPN, RiseupVPN, Surfshark, Windscribe)
+- [X4BNet/lists_vpn](https://github.com/X4BNet/lists_vpn) — ASN-based VPN networks (IPv4 and IPv6)
 - [NazgulCoder/IPLists](https://github.com/NazgulCoder/IPLists) — Daily updated VPN lists
 - [fastasfuck-net/VPN-List](https://github.com/fastasfuck-net/VPN-List) — Aggregated VPN/proxy IPs
+- [mthcht/awesome-lists (VPN)](https://github.com/mthcht/awesome-lists/tree/main/Lists/VPN) — Per-provider server lists (Mullvad, NordVPN, ProtonVPN, Surfshark)
+- [cloud-ip-ranges.com](https://cloud-ip-ranges.com/categories/vpn-networks) — Provider ranges (AirVPN, Mullvad, NordVPN, Windscribe, IVPN, Tor)
 
 ## Format
 
@@ -17,13 +19,14 @@ Aggregated VPN IP blocklist compiled from multiple open-source lists, summarized
 - No individual host addresses (`/32` or `/128`)
 - Sorted and deduplicated
 
-## Files
+## File
 
-- `OpenSource-VPN-IP-Blocklist.txt` — Latest version
-- `OpenSource-VPN-IP-Blocklist-YYYY-MM-DD.txt` — Dated snapshots
+- `OpenSource-VPN-IP-Blocklist.txt` — Latest version (updated daily)
 
 ## Usage
 
 Feed the list to your firewall, IDS, or security tool of choice. Suitable for network blocklists, threat intelligence feeds, and egress filtering.
 
-Updated daily.
+## Update
+
+The list is refreshed daily. The primary file is always named `OpenSource-VPN-IP-Blocklist.txt`.
