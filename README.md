@@ -10,6 +10,13 @@
 
 # Open Source VPN IP Blocklist
 
+## Stats
+
+- **Total subnets:** 31844
+- **IPv4:** 20138
+- **IPv6:** 11709
+
+
 Aggregated VPN IP blocklist compiled from multiple open-source lists, summarized to covering subnets for efficient firewall and security use.
 
 Generated with assistance from Grok.
