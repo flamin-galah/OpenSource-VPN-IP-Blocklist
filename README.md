@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.png" alt="Flamin Galah" width="180">
+  <img src="banner.jpg" alt="Flamin Galah" width="700">
 </p>
 
 <p align="center">
