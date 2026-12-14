@@ -33,7 +33,6 @@ Aggregated VPN IP blocklist compiled from multiple open-source lists, summarized
 - One CIDR network per line
 - Collapsed to minimal covering subnets
 - Sorted and deduplicated
-- No comments (FMC compatible)
 
 ## File
 
