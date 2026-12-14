@@ -18,17 +18,6 @@ Aggregated VPN IP blocklist compiled from multiple open-source lists, summarized
 - **IPv4:** 64226
 - **IPv6:** 36373
 
-
-
-
-
-
-
-
-
-
-
-
 ## Sources
 
 - [cloud-ip-ranges.com](https://cloud-ip-ranges.com/categories/vpn-networks) — VPN providers (AirVPN, IVPN, Mullvad, NordVPN, OVPN, PIA, Windscribe)
@@ -37,13 +26,14 @@ Aggregated VPN IP blocklist compiled from multiple open-source lists, summarized
 - [tn3w/ProtonVPN-IPs](https://github.com/tn3w/ProtonVPN-IPs) — ProtonVPN ranges
 - [NazgulCoder/IPLists](https://github.com/NazgulCoder/IPLists) — Daily updated VPN lists
 - Surfshark AS209854 (Cyberzone) — aggregated prefixes from ipverse, with Google ranges filtered out
-
+- [Tarragon CTI Big VPN list](https://api-v3.tarragon-cti.uk/tarragon/Big-VPN-list.txt) — OSINT VPN + datacenter ranges
 
 ## Format
 
 - One CIDR network per line
 - Collapsed to minimal covering subnets
 - Sorted and deduplicated
+- No comments (FMC compatible)
 
 ## File
 
