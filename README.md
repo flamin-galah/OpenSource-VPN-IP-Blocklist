@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://grok.x.ai"><img src="https://img.shields.io/badge/Grok-Built%20with-black?style=for-the-badge&logo=x&logoColor=white" alt="Built with Grok"></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python"></a>
   <a href="https://github.com/flamin-galah/OpenSource-VPN-IP-Blocklist"><img src="https://img.shields.io/badge/Updates-Daily-blue?style=for-the-badge" alt="Updated daily"></a>
   <a href="https://github.com/flamin-galah/OpenSource-VPN-IP-Blocklist"><img src="https://img.shields.io/badge/Open%20Source-MIT-green?style=for-the-badge" alt="Open Source"></a>
 </p>
@@ -17,11 +18,6 @@ Aggregated VPN IP blocklist compiled from multiple open-source lists, summarized
 - **Total subnets:** 122886
 - **IPv4:** 86610
 - **IPv6:** 36276
-
-
-
-
-
 
 ## Sources
 
