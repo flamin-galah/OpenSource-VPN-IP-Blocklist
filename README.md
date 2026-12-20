@@ -15,9 +15,10 @@ Aggregated VPN IP blocklist compiled from multiple open-source lists, summarized
 
 ## Stats
 
-- **Total subnets:** 122579
-- **IPv4:** 86557
-- **IPv6:** 36022
+- **Total subnets:** 121975
+- **IPv4:** 86544
+- **IPv6:** 35431
+
 
 
 
